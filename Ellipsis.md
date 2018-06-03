@@ -1,0 +1,38 @@
+# Exemples de phrases de UD-French-GSD avec élision du verbe
+
+  * `fr-ud-dev_00591` En 1945 la production est de 25 000 tonnes de pulvérulents et en 1960 de 80 000 tonnes d'engrais.
+
+  * `fr-ud-dev_00954` La température minimale moyenne de l'année se situe autour des 9°C et la maximale 19°C.
+  * `fr-ud-dev_01008` Quatre points sont accordés pour une victoire et deux pour un nul.
+  * `fr-ud-dev_01926` Le droit d'entrée est de 15 $ pour les adultes, 12 $ pour les 65 ans et plus, 9 $ pour les jeunes de 13 à 25 ans et c'est gratuit pour les moins de 12 ans.
+  * `fr-ud-train_02404` Les filles dormaient dans la même chambre et les garçons également.
+  * `fr-ud-train_02640` Le premier comportait les noms et un code de référence, le deuxième, ce code de référence et la fausse identité des enfants, le troisième, le code et l'endroit où ils se cachaient et enfin, le dernier reprenait, le code et leur adresse réelle.
+  * `fr-ud-train_03223` Les moules étaient vraiment bonnes, mais le service Zéro
+  * `fr-ud-train_03347` Maire de Longny-au-Perche et conseiller général, il est député de l'Orne de 1914 à 1931 et sénateur de ce même département de 1931 à 1940.
+  * `fr-ud-train_03620` Elle présente quatre doigts aux pattes antérieures et cinq aux pattes postérieures.
+  * `fr-ud-train_03623` À Dortmund circulent des cabines uniques, à Düsseldorf des rames de deux cabines.
+  * `fr-ud-train_05845` La question que nous devons nous poser ici est : comment se fait-il que les Sephiroth soient androgynes alors que certaines sont appelées mâles et d'autres femelles ?
+  * `fr-ud-train_06674` Michael Schumacher est troisième et les pilotes Ferrari, Jean Alesi et Gerhard Berger, qui ont dominé la majeure partie de la séance d'essais, juste derrière.
+  * `fr-ud-train_07056` Selon Lacroix, 40% de son vocabulaire est songhaï et 30% issu de l'arabe et du berbère.
+  * `fr-ud-train_08529` Aujourd'hui, Lucifer et Belzébuth incarnent les deux visages du diable (Lucifer en est le visage violent et haineux, Belzébuth la face perverse et incestueuse).
+  * `fr-ud-train_08787` […] il est considéré comme indivis entre ses co-propriétaires dont certains sont lorrains et d'autres alsaciens...
+  * `fr-ud-train_09177` L'Avent, commencement de l'année liturgique, est le temps où nous pouvons et où nous devons prendre de la distance, faire notre examen de conscience, comprendre notre vie, voir ce qui ne va pas, ce qui peut être amélioré et cesser de vivre le nez sur le guidon sans jamais se remettre en question.
+  * `fr-ud-train_09233` En outre, il représente le clergé parmi les Élus des États de Bourgogne, de 1727 à 1730, puis encore de 1736 à 1739.
+  * `fr-ud-train_09763` Elles peuvent utiliser des registres à décalage à rétroaction linéaire, composés de façon non linéaire (par exemple A5/1 ou E0, mais pas RC4 qui est ou a été très répandu)... ou utiliser un chiffrement par bloc en mode avec un mode opératoire adapté.
+  * `fr-ud-train_10447` La chambre est bien agencée et la salle de bain très spacieuse.
+  * `fr-ud-train_11158` Bien sûr, telle politique peut être bénéfique et telle autre mauvaise.
+  * `fr-ud-train_12412` On comprend à la fin que Greta habite Berlin-Est et le narrateur, Berlin-Ouest.
+  * `fr-ud-train_12955` Il est bordé par le Pančevački put, au nord, artère qui le sépare du Blok Branko Momirov à l'ouest, du Blok Grga Andrijanović et du Blok Zaga Malivuk au nord.
+  * `fr-ud-train_13098` Jacques Plasse est né en 1901 à Paris, Bilou Le Caisne en 1911 à Oued El Alleug (Blida, Algérie).
+  * `fr-ud-train_14244` Leur longueur peut atteindre environ trois mètres (10 pieds selon Vitruve), et le diamètre extérieur atteindre 30 cm pour une conduite principale, comme celle trouvée sous le decumanus maximus d'Ostie.
+
+
+# Exemples de phrases avec élision d'auxiliaire
+
+Voir dans [Grew-match](http://match.grew.fr/?custom=5b13e3e03c2aa&corpus=UD_French-GSD@dev) le motif suivant
+```
+pattern { GOV -[nsubj:pass]-> DEP }
+without { GOV -[aux:pass]->  X }
+```
+
+
