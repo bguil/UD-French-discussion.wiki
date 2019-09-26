@@ -1,11 +1,12 @@
 # Exemples de phrases de UD-French-GSD avec élision du verbe
 
   * `fr-ud-dev_00591` En 1945 la production est de 25 000 tonnes de pulvérulents et en 1960 de 80 000 tonnes d'engrais.
+  * `fr-ud-dev_01218` Un renouvellement de l'effectif est à l'ordre du jour ainsi qu'un changement d'entraineur : Jürgen Klopp succédant à Thomas Doll.
   * `fr-ud-dev_01289` C'est la mise en ordre des lois et juridictions du royaume, dont le Sud était de droit « romain » et le nord de droit coutumier.
-
   * `fr-ud-dev_00954` La température minimale moyenne de l'année se situe autour des 9°C et la maximale 19°C.
   * `fr-ud-dev_01008` Quatre points sont accordés pour une victoire et deux pour un nul.
   * `fr-ud-dev_01926` Le droit d'entrée est de 15 $ pour les adultes, 12 $ pour les 65 ans et plus, 9 $ pour les jeunes de 13 à 25 ans et c'est gratuit pour les moins de 12 ans.
+  * `fr-ud-train_00367` Le biélorusse était parlé à la maison par 46,06% de la population et le russe par 52,35%.
   *`fr-ud-train_00732` Selon le maire, la technologie est obsolète, les pièces de rechange indisponibles et les compétences techniques éparpillées.
   * `fr-ud-train_02404` Les filles dormaient dans la même chambre et les garçons également.
   * `fr-ud-train_02640` Le premier comportait les noms et un code de référence, le deuxième, ce code de référence et la fausse identité des enfants, le troisième, le code et l'endroit où ils se cachaient et enfin, le dernier reprenait, le code et leur adresse réelle.
@@ -14,6 +15,8 @@
   * `fr-ud-train_03620` Elle présente quatre doigts aux pattes antérieures et cinq aux pattes postérieures.
   * `fr-ud-train_03623` À Dortmund circulent des cabines uniques, à Düsseldorf des rames de deux cabines.
   * `fr-ud-train_04608` Au nord, il est bordé par la rivière Kalovita et par le Blok Sava Kovačević, à l'est par le Blok Zaga Malivuk, au sud par le Pančevački put et le Blok Braća Marić et, à l'est, par le Zrenjaninski put, le Blok Branko Momirov et le Partizanski Blok.
+  * `fr-ud-train_05038` Son neveu Léonce Chagot lui succèdera puis, en 1893, Lionel de Gournay.
+  * `fr-ud-train_05093` Son dos est gris violacé, son ventre de couleur crème.
   * `fr-ud-train_05845` La question que nous devons nous poser ici est : comment se fait-il que les Sephiroth soient androgynes alors que certaines sont appelées mâles et d'autres femelles ?
   * `fr-ud-train_06674` Michael Schumacher est troisième et les pilotes Ferrari, Jean Alesi et Gerhard Berger, qui ont dominé la majeure partie de la séance d'essais, juste derrière.
   * `fr-ud-train_07056` Selon Lacroix, 40% de son vocabulaire est songhaï et 30% issu de l'arabe et du berbère.
@@ -31,6 +34,8 @@
   * `fr-ud-train_12412` On comprend à la fin que Greta habite Berlin-Est et le narrateur, Berlin-Ouest.
   * `fr-ud-train_12955` Il est bordé par le Pančevački put, au nord, artère qui le sépare du Blok Branko Momirov à l'ouest, du Blok Grga Andrijanović et du Blok Zaga Malivuk au nord.
   * `fr-ud-train_13098` Jacques Plasse est né en 1901 à Paris, Bilou Le Caisne en 1911 à Oued El Alleug (Blida, Algérie).
+  * `fr-ud-train_13252 `À l'issue de ces matches, les huit nations dominant leur groupe sont automatiquement qualifiées, ainsi que les deux meilleures équipes arrivées deuxièmes.
+  * `fr-ud-train_13537` Deux territoires donc, et si l'un est mental et l'autre géographique, l'engagement sensible est leur point d'achoppement.
   * `fr-ud-train_14244` Leur longueur peut atteindre environ trois mètres (10 pieds selon Vitruve), et le diamètre extérieur atteindre 30 cm pour une conduite principale, comme celle trouvée sous le decumanus maximus d'Ostie.
 
 
