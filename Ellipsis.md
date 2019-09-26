@@ -6,6 +6,7 @@
   * `fr-ud-dev_00954` La température minimale moyenne de l'année se situe autour des 9°C et la maximale 19°C.
   * `fr-ud-dev_01008` Quatre points sont accordés pour une victoire et deux pour un nul.
   * `fr-ud-dev_01926` Le droit d'entrée est de 15 $ pour les adultes, 12 $ pour les 65 ans et plus, 9 $ pour les jeunes de 13 à 25 ans et c'est gratuit pour les moins de 12 ans.
+  *`fr-ud-train_00732` Selon le maire, la technologie est obsolète, les pièces de rechange indisponibles et les compétences techniques éparpillées.
   * `fr-ud-train_02404` Les filles dormaient dans la même chambre et les garçons également.
   * `fr-ud-train_02640` Le premier comportait les noms et un code de référence, le deuxième, ce code de référence et la fausse identité des enfants, le troisième, le code et l'endroit où ils se cachaient et enfin, le dernier reprenait, le code et leur adresse réelle.
   * `fr-ud-train_03223` Les moules étaient vraiment bonnes, mais le service Zéro
@@ -13,10 +14,10 @@
   * `fr-ud-train_03620` Elle présente quatre doigts aux pattes antérieures et cinq aux pattes postérieures.
   * `fr-ud-train_03623` À Dortmund circulent des cabines uniques, à Düsseldorf des rames de deux cabines.
   * `fr-ud-train_04608` Au nord, il est bordé par la rivière Kalovita et par le Blok Sava Kovačević, à l'est par le Blok Zaga Malivuk, au sud par le Pančevački put et le Blok Braća Marić et, à l'est, par le Zrenjaninski put, le Blok Branko Momirov et le Partizanski Blok.
-
   * `fr-ud-train_05845` La question que nous devons nous poser ici est : comment se fait-il que les Sephiroth soient androgynes alors que certaines sont appelées mâles et d'autres femelles ?
   * `fr-ud-train_06674` Michael Schumacher est troisième et les pilotes Ferrari, Jean Alesi et Gerhard Berger, qui ont dominé la majeure partie de la séance d'essais, juste derrière.
   * `fr-ud-train_07056` Selon Lacroix, 40% de son vocabulaire est songhaï et 30% issu de l'arabe et du berbère.
+  * `fr-ud-train_07386` Il devait être un puissant ninja, mais relax et affectueux, et finissant toujours ses phrases par la formule de politesse japonaise.
   * `fr-ud-train_08529` Aujourd'hui, Lucifer et Belzébuth incarnent les deux visages du diable (Lucifer en est le visage violent et haineux, Belzébuth la face perverse et incestueuse).
   * `fr-ud-train_08787` […] il est considéré comme indivis entre ses co-propriétaires dont certains sont lorrains et d'autres alsaciens...
   * `fr-ud-train_09177` L'Avent, commencement de l'année liturgique, est le temps où nous pouvons et où nous devons prendre de la distance, faire notre examen de conscience, comprendre notre vie, voir ce qui ne va pas, ce qui peut être amélioré et cesser de vivre le nez sur le guidon sans jamais se remettre en question.
