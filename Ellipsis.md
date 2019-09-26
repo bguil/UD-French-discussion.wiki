@@ -22,8 +22,11 @@
   * `fr-ud-train_08787` […] il est considéré comme indivis entre ses co-propriétaires dont certains sont lorrains et d'autres alsaciens...
   * `fr-ud-train_09177` L'Avent, commencement de l'année liturgique, est le temps où nous pouvons et où nous devons prendre de la distance, faire notre examen de conscience, comprendre notre vie, voir ce qui ne va pas, ce qui peut être amélioré et cesser de vivre le nez sur le guidon sans jamais se remettre en question.
   * `fr-ud-train_09233` En outre, il représente le clergé parmi les Élus des États de Bourgogne, de 1727 à 1730, puis encore de 1736 à 1739.
+  * `fr-ud-train_09732` Édouard IV s'est placé au centre de l'armée yorkiste alors que Neville commande l'aile gauche et Fauconberg l'aile droite.
   * `fr-ud-train_09763` Elles peuvent utiliser des registres à décalage à rétroaction linéaire, composés de façon non linéaire (par exemple A5/1 ou E0, mais pas RC4 qui est ou a été très répandu)... ou utiliser un chiffrement par bloc en mode avec un mode opératoire adapté.
   * `fr-ud-train_10447` La chambre est bien agencée et la salle de bain très spacieuse.
+  *`fr-ud-train_10839`Son lieu de sépulture n'est pas certain : les uns prétendent qu'il est enterré sous les grands arbres recouverts de chiffons, les autres dans le marabout où l'on sacrifie les animaux.
+  *`fr-ud-train_11459`En 2002, les Serbes représentaient 87,27% de la population totale, les Roumains, 10,51% et les Tsiganes 1,76%.
   * `fr-ud-train_11158` Bien sûr, telle politique peut être bénéfique et telle autre mauvaise.
   * `fr-ud-train_12412` On comprend à la fin que Greta habite Berlin-Est et le narrateur, Berlin-Ouest.
   * `fr-ud-train_12955` Il est bordé par le Pančevački put, au nord, artère qui le sépare du Blok Branko Momirov à l'ouest, du Blok Grga Andrijanović et du Blok Zaga Malivuk au nord.
