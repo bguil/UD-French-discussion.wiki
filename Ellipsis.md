@@ -11,18 +11,23 @@
   * `fr-ud-train_05038` Son neveu Léonce Chagot lui succèdera puis, en 1893, Lionel de Gournay.
   * `fr-ud-train_05845` La question que nous devons nous poser ici est : comment se fait-il que les Sephiroth soient androgynes alors que certaines sont appelées mâles et d'autres femelles ?
   * `fr-ud-train_07386` Il devait être un puissant ninja, mais relax et affectueux, et finissant toujours ses phrases par la formule de politesse japonaise.
+  * `fr-ud-train_08176` Le premier album s'intitule Alain Cardan, le deuxième Citoyen de l'espace, le troisième Allo... ici Vénus et le quatrième L'exode de la croix ansée.
   * `fr-ud-train_08529` Aujourd'hui, Lucifer et Belzébuth incarnent les deux visages du diable (Lucifer en est le visage violent et haineux, Belzébuth la face perverse et incestueuse).
   * `fr-ud-train_08787` […] il est considéré comme indivis entre ses co-propriétaires dont certains sont lorrains et d'autres alsaciens...
   * `fr-ud-train_09177` L'Avent, commencement de l'année liturgique, est le temps où nous pouvons et où nous devons prendre de la distance, faire notre examen de conscience, comprendre notre vie, voir ce qui ne va pas, ce qui peut être amélioré et cesser de vivre le nez sur le guidon sans jamais se remettre en question.
   * `fr-ud-train_09233` En outre, il représente le clergé parmi les Élus des États de Bourgogne, de 1727 à 1730, puis encore de 1736 à 1739.
   * `fr-ud-train_09732` Édouard IV s'est placé au centre de l'armée yorkiste alors que Neville commande l'aile gauche et Fauconberg l'aile droite.
   * `fr-ud-train_09763` Elles peuvent utiliser des registres à décalage à rétroaction linéaire, composés de façon non linéaire (par exemple A5/1 ou E0, mais pas RC4 qui est ou a été très répandu)... ou utiliser un chiffrement par bloc en mode avec un mode opératoire adapté.
+  * `fr-ud-train_10049` Une usine était implantée à Aubervilliers et l'autre à Grasse.
+  * `fr-ud-train_10636` Le château se visite ainsi que des souterrains et un espace médiéval où plane la légende de la gatte d'or.
   * `fr-ud-train_10839` Son lieu de sépulture n'est pas certain : les uns prétendent qu'il est enterré sous les grands arbres recouverts de chiffons, les autres dans le marabout où l'on sacrifie les animaux.
   * `fr-ud-train_11459`En 2002, les Serbes représentaient 87,27% de la population totale, les Roumains, 10,51% et les Tsiganes 1,76%.
   * `fr-ud-train_12412` On comprend à la fin que Greta habite Berlin-Est et le narrateur, Berlin-Ouest.
+  * `fr-ud-train_12725` Cette médaille britannique a été autorisée en avril 1917 et la barrette seulement le 19 octobre 1919.
   * `fr-ud-train_12955` Il est bordé par le Pančevački put, au nord, artère qui le sépare du Blok Branko Momirov à l'ouest, du Blok Grga Andrijanović et du Blok Zaga Malivuk au nord.
   * `fr-ud-train_13098` Jacques Plasse est né en 1901 à Paris, Bilou Le Caisne en 1911 à Oued El Alleug (Blida, Algérie).
   * `fr-ud-train_13252 `À l'issue de ces matches, les huit nations dominant leur groupe sont automatiquement qualifiées, ainsi que les deux meilleures équipes arrivées deuxièmes.
+  * `fr-ud-train_13757` De nombreux gisements ont été découverts, la plupart se trouvant dans le canton du Valais, les autres dans les cantons des Grisons et de Saint-Gall.
   * `fr-ud-train_14244` Leur longueur peut atteindre environ trois mètres (10 pieds selon Vitruve), et le diamètre extérieur atteindre 30 cm pour une conduite principale, comme celle trouvée sous le decumanus maximus d'Ostie.
 
 
