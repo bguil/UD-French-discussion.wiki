@@ -1,10 +1,24 @@
 # Exemples de phrases de UD-French-GSD avec élision du verbe
 
+  * `fr-ud-dev_00067` On en avait vue une dizaine au premier contrôle mais pas celle là.
+  * `fr-ud-dev_00360`  L'entreprise a douze sites dans le monde, dont trois principaux en France (Montigny-le-Bretonneux, Loches et Lingolsheim), en Belgique, au Canada et aux États-Unis, ainsi que des filiales commerciales en Angleterre, en Allemagne, en Suède et au Japon.
+  *  `fr-ud-dev_00952` Identifié à Shou, il porte deux hautes plumes sur la tête et un pagne long.
   * `fr-ud-dev_00954` La température minimale moyenne de l'année se situe autour des 9°C et la maximale 19°C.
   * `fr-ud-dev_01008` Quatre points sont accordés pour une victoire et deux pour un nul.
+  *  `fr-ud-dev_01437` Ce vallon est bordé au nord par le pic Saint-André (2857 mètres) et le pic de Chabrières (2746 m), à l'est par le pic de Crévoux (2644 m) et la pointe de l'Eyssina (2837 m), et au sud par le Grand Parpaillon (2990 m) et l'arête de la Ratelle (2572 m).
+  *  `fr-ud-test_00207` Au menu, en entrée, du pas grand chose, avec beaucoup de salade autour, et une giclée de vinaigre balsamique.
+  *  `fr-ud-train_00028` ARF (Application Roll-over Facility) est un logiciel de haute disponibilité, fonctionnant sous AIX sur les machines Bull Escala ou Linux sur les serveurs Bull Novascale.
+  *  `fr-ud-train_00114` Tout en exprimant sa « profonde préoccupation face à la nette détérioration de la situation au Sahara occidental », le Parlement européen « condamne fermement, les violents incidents qui se sont produits dans le camp de Gdeim Izik lors de son démantèlement, ainsi que dans la ville d'El Ayoun ».
+  * `fr-ud-train_00324`  Cet accident suscita une forte polémique en Espagne (à un moment où la présence espagnole au sein des missions de l'ISAF était contestée) et des accusations envers le ministre de la Défense Federico Trillo d'avoir loué des avions bon marché et peu fiables.
   * `fr-ud-train_00367` Le biélorusse était parlé à la maison par 46,06% de la population et le russe par 52,35%.
+  * `fr-ud-train_00397` IVECO fabrique son Daily dans ses usines italiennes de Brescia, à l'Est de Milan mais également dans de nombreux pays étrangers :
+  * `fr-ud-train_01846` Il vole en une génération de juin à août dans le nord de son aire, deux générations, entre mars et novembre ailleurs.
+  *  `fr-ud-train_02208` Onomacrite agit-il comme un des nombreux pseudépigraphes de l'antiquité, c'est-à-dire de bonne foi, même si nous avons toujours tendance à soupçonner le procédé qui nous choque, ou comme un mystificateur et un plagiaire désireux de tromper son monde ?
   * `fr-ud-train_02404` Les filles dormaient dans la même chambre et les garçons également.
   * `fr-ud-train_02640` Le premier comportait les noms et un code de référence, le deuxième, ce code de référence et la fausse identité des enfants, le troisième, le code et l'endroit où ils se cachaient et enfin, le dernier reprenait, le code et leur adresse réelle.
+  * `fr-ud-train_02899` Cette extension ajoute de nouveaux dispositifs au jeu de base, ainsi qu'un nouveau scénario complet (25h de jeu).
+  * `fr-ud-train_03131`  Il examine notamment les projets de lois et d'ordonnances, avant que ceux-ci ne soient soumis au conseil des ministres, ainsi que les projets de décret que la loi qualifie de « décret en Conseil d'État ».
+  * `fr-ud-train_03362` Il enseigne ensuite à la faculté des sciences de Lille à 23 ans, puis à Paris 5 ans plus tard.
   * `fr-ud-train_03620` Elle présente quatre doigts aux pattes antérieures et cinq aux pattes postérieures.
   * `fr-ud-train_03623` À Dortmund circulent des cabines uniques, à Düsseldorf des rames de deux cabines.
   * `fr-ud-train_04608` Au nord, il est bordé par la rivière Kalovita et par le Blok Sava Kovačević, à l'est par le Blok Zaga Malivuk, au sud par le Pančevački put et le Blok Braća Marić et, à l'est, par le Zrenjaninski put, le Blok Branko Momirov et le Partizanski Blok.
