@@ -32,26 +32,49 @@
   * `fr-ud-train_06368` Pour y avoir fait mon cours il y a quelques années, je peux dire que la qualité de l'enseignement que j'y ai reçu a été d'un grand professionnalisme et m'a permis d'acquérir les compétences nécessaires pour obtenir un emploi rapidement et une carrière remplie d'opportunités des plus enrichissantes.
   * `fr-ud-train_06635`  La théorie ondulatoire de la lumière a été principalement développée par Christiaan Huygens dans les années 1670, et par Augustin Fresnel.
   * `fr-ud-train_06704` Il a tenu des expositions personnelles depuis 1973 et des expositions de groupe depuis 1983.
+  * `fr-ud-train_06963` En 2003, il prend les rênes de la Primavera avec qui il remporte le championnat en 2005-2006, deux Coppa Italia Primavera (2003-2004 et 2006-2007), deux Supercoppa Primavera (2006 et 2007) et deux Tornei di Viareggio (2004 et 2005).
+  * `fr-ud-train_07333` Il a une vingtaine de sélections en France toutes catégories et une vingtaine en sélection portugaise ;
   * `fr-ud-train_07386` Il devait être un puissant ninja, mais relax et affectueux, et finissant toujours ses phrases par la formule de politesse japonaise.
+  * `fr-ud-train_08084` La marque est fondée par sa créatrice éponyme et son mari en 1993, avec l'ouverture d'un premier point de vente à Paris dans le quartier de Saint-Germain-des-Prés l'année suivante, puis d'un réseau national, et enfin international par la suite ;
   * `fr-ud-train_08176` Le premier album s'intitule Alain Cardan, le deuxième Citoyen de l'espace, le troisième Allo... ici Vénus et le quatrième L'exode de la croix ansée.
   * `fr-ud-train_08529` Aujourd'hui, Lucifer et Belzébuth incarnent les deux visages du diable (Lucifer en est le visage violent et haineux, Belzébuth la face perverse et incestueuse).
   * `fr-ud-train_08787` […] il est considéré comme indivis entre ses co-propriétaires dont certains sont lorrains et d'autres alsaciens...
   * `fr-ud-train_09177` L'Avent, commencement de l'année liturgique, est le temps où nous pouvons et où nous devons prendre de la distance, faire notre examen de conscience, comprendre notre vie, voir ce qui ne va pas, ce qui peut être amélioré et cesser de vivre le nez sur le guidon sans jamais se remettre en question.
   * `fr-ud-train_09233` En outre, il représente le clergé parmi les Élus des États de Bourgogne, de 1727 à 1730, puis encore de 1736 à 1739.
+  * `fr-ud-train_09601` La rue Pouchet est desservie par la ligne aux stations Brochant et Porte de Saint-Ouen, ainsi qu'à proximité par les lignes de bus RATP.
   * `fr-ud-train_09732` Édouard IV s'est placé au centre de l'armée yorkiste alors que Neville commande l'aile gauche et Fauconberg l'aile droite.
   * `fr-ud-train_09763` Elles peuvent utiliser des registres à décalage à rétroaction linéaire, composés de façon non linéaire (par exemple A5/1 ou E0, mais pas RC4 qui est ou a été très répandu)... ou utiliser un chiffrement par bloc en mode avec un mode opératoire adapté.
   * `fr-ud-train_10049` Une usine était implantée à Aubervilliers et l'autre à Grasse.
+  * `fr-ud-train_10176` Nous n'avons pas pris de desserts faute de temps ni de cafés faute du prix des boissons.
+  * `fr-ud-train_10199` Elle était un empire puissant au Moyen Âge, dans la période de 681 à 1018 (Premier Empire) et de 1185 à 1396 (Second Empire).
+  * `fr-ud-train_10331` Il se retire dans la région de Svin en septembre 1943 et à Mozyr en décembre.
   * `fr-ud-train_10636` Le château se visite ainsi que des souterrains et un espace médiéval où plane la légende de la gatte d'or.
+  * `fr-ud-train_10674` Il faut signaler sa Fauna Hungariae qui paraît en 1967 pour la partie sur les amphibiens et en 1978 pour celle sur les reptiles.
+  * `fr-ud-train_10976` Il a disputé le Super 12 avec les Sharks (8 matchs en 2004) et la Currie Cup avec les Mighty Elephants (2 matchs en 2004-05).
   * `fr-ud-train_10839` Son lieu de sépulture n'est pas certain : les uns prétendent qu'il est enterré sous les grands arbres recouverts de chiffons, les autres dans le marabout où l'on sacrifie les animaux.
+  * `fr-ud-train_11187` Il fut élu membre associé de la Royal Academy en 1861 et membre à part entière en 1869 ;
   * `fr-ud-train_11459`En 2002, les Serbes représentaient 87,27% de la population totale, les Roumains, 10,51% et les Tsiganes 1,76%.
+  * `fr-ud-train_11637` Il se qualifia six fois pour le cycle des candidats au championnat du monde, terminant 3 des tournois des candidats de 1956 et 1962, et demi-finaliste en 1965.
+  * `fr-ud-train_12316` La Class 465 (Networker) est une série de rames automotrices électriques britanniques, construites par Metropolitan Cammell et Brel, entre 1991 et 1993, et par ABB Rail entre 1993 et 1994.
+  * `fr-ud-train_12396`  De cette époque, on peut retenir les noms du docteur Jean Comandon, qui avait installé à l'institut Pasteur un petit service cinématographique, et celui de Jean Painlevé qui réalisa son premier documentaire scientifique : "La Pieuvre" en 1925, puis les célèbres "Hippocampe" en 1934, et "Assassins d'eau douce" en 1946.
   * `fr-ud-train_12412` On comprend à la fin que Greta habite Berlin-Est et le narrateur, Berlin-Ouest.
+  * `fr-ud-train_12445` En France, cette espèce est protégée depuis 1988 dans la région Champagne-Ardenne, depuis 1990 dans la région Haute-Normandie et depuis 1992 dans les régions Bourgogne et Franche-Comté.
+  * `fr-ud-train_12625` Les hommes préhistoriques ont laissé de nombreux témoignages dans la région de Bône : silex taillés ou polis, menhirs, cromlechs, dolmens, que ce soit à Roknia pour le plus connu ou bien encore à Guelma, Le Tarf ou Chapuis.
+  * `fr-ud-train_12689` Et l'âne vit l'ange est le premier roman de Nick Cave, paru une première fois au Royaume-Uni chez Black Spring Press en 1989 et aux États-Unis chez Harper Collins, reparu en 2003 chez 2.13.61 (ISBN 1-880985-72-1).
   * `fr-ud-train_12725` Cette médaille britannique a été autorisée en avril 1917 et la barrette seulement le 19 octobre 1919.
+  * `fr-ud-train_12912` Nommé ensuite Professeur à l'Université de Nice (1969), il devient Directeur du Centre du XXe siècle (1974), puis Doyen de l'U.E.R. Civilisations.
   * `fr-ud-train_12955` Il est bordé par le Pančevački put, au nord, artère qui le sépare du Blok Branko Momirov à l'ouest, du Blok Grga Andrijanović et du Blok Zaga Malivuk au nord.
   * `fr-ud-train_13098` Jacques Plasse est né en 1901 à Paris, Bilou Le Caisne en 1911 à Oued El Alleug (Blida, Algérie).
+  * `fr-ud-train_13175` Il annonce sa retraite internationale en 2004 tout en continuant à jouer pour son club des Leicester Tigers avec lesquels il gagne notamment deux Coupes d'Europe de rugby en 2001 et 2002 et quatre titres consécutifs de champion d'Angleterre de 1999 à 2002.
   * `fr-ud-train_13252 `À l'issue de ces matches, les huit nations dominant leur groupe sont automatiquement qualifiées, ainsi que les deux meilleures équipes arrivées deuxièmes.
+  *`fr-ud-train_13395`  Un cinquième opéra, The Golden Web (livret de Frederick Corder et B. C. Stephenson), un opéra bouffe plus légèr que ses prédécesseurs, a été produit (après le décès du compositeur) par le Carl Rosa Opera Company à Liverpool le 15 février, et au Lyric Theatre à Londres le 11 mars 1893.
+  * `fr-ud-train_13715` Il est bordé par la Chine au nord, le Laos, le Cambodge et le golfe de Thaïlande à l'ouest et la mer de Chine méridionale à l'est et au sud.
   * `fr-ud-train_13757` De nombreux gisements ont été découverts, la plupart se trouvant dans le canton du Valais, les autres dans les cantons des Grisons et de Saint-Gall.
   * `fr-ud-train_14244` Leur longueur peut atteindre environ trois mètres (10 pieds selon Vitruve), et le diamètre extérieur atteindre 30 cm pour une conduite principale, comme celle trouvée sous le decumanus maximus d'Ostie.
-
+  * `fr-ud-train_14262` Elle reçoit, entre autres, le prix Hugo en 1994 et le prix World Fantasy pour son travail d'éditrice du Magazine of Fantasy ans Science Fiction, ainsi que le prix Locus du meilleur roman court en 1992 (pour la nouvelle La Galerie de ses rêves, The Gallery of His Dreams) et du meilleur essai.
+  *`fr-ud-train_14393` Ils montrent des scènes sexuellement explicites dans une limousine ou autour d'un jacuzzi et d'un taureau mécanique, ou encore de striptease dans une cage et autour d'une barre de pole dance.
+  * `fr-ud-train_14450` Cependant, l'album est un échec relatif, vendu à 900 000 exemplaires aux États-Unis au milieu de l'année 1999 et à peine plus de 2 millions d'exemplaires dans le monde.
+  * `fr-ud-train_14472` Il est ainsi cité abondamment par Jacques-Henri Bernardin de Saint-Pierre (1737-1814) dans ses Harmonies de la nature et par bien d'autres naturalistes.
 
 # Exemples de phrases avec élision d'auxiliaire
 
