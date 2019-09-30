@@ -21,9 +21,17 @@
   * `fr-ud-train_03362` Il enseigne ensuite à la faculté des sciences de Lille à 23 ans, puis à Paris 5 ans plus tard.
   * `fr-ud-train_03620` Elle présente quatre doigts aux pattes antérieures et cinq aux pattes postérieures.
   * `fr-ud-train_03623` À Dortmund circulent des cabines uniques, à Düsseldorf des rames de deux cabines.
+  * `fr-ud-train_03949` En 1982, il obtient le premier prix de trombone à l'unanimité et un premier prix de musique de chambre au conservatoire de Toulouse, et à Paris, il obtient le premier prix de trombone au Conservatoire national supérieur de musique.
+  * `fr-ud-train_04455` Il a influencé un grand nombre d'architectes, dont plusieurs ont étudié avec lui, et par la même occasion divers courants artistiques, dont l'expressionnisme.
   * `fr-ud-train_04608` Au nord, il est bordé par la rivière Kalovita et par le Blok Sava Kovačević, à l'est par le Blok Zaga Malivuk, au sud par le Pančevački put et le Blok Braća Marić et, à l'est, par le Zrenjaninski put, le Blok Branko Momirov et le Partizanski Blok.
+  * `fr-ud-train_04966` Durant son service militaire, il obtient une licence de pilote et de navigation de la part des britanniques et suit des cours à l'université militaire aérienne de l'USAF à Montgomery en Alabama aussi bien qu'à l'Air Transport Senior Course à Washington, D.C et des cours de management.
   * `fr-ud-train_05038` Son neveu Léonce Chagot lui succèdera puis, en 1893, Lionel de Gournay.
+  * `fr-ud-train_05219` L'agence Dagong est notamment connue pour attribuer une note plus faible à la dette souveraine américaine (« AA », abaissée à « A + » en juillet 2010, puis à « A » le 3 août 2011) que ses 3 concurrentes (AAA, puis AA + pour Standard & Poor's le 5 août 2011).
+  * `fr-ud-train_05746`Il reconnaît le Royaume d'Italie sous la maison de Savoie, et Rome comme capitale du Royaume d'Italie.
   * `fr-ud-train_05845` La question que nous devons nous poser ici est : comment se fait-il que les Sephiroth soient androgynes alors que certaines sont appelées mâles et d'autres femelles ?
+  * `fr-ud-train_06368` Pour y avoir fait mon cours il y a quelques années, je peux dire que la qualité de l'enseignement que j'y ai reçu a été d'un grand professionnalisme et m'a permis d'acquérir les compétences nécessaires pour obtenir un emploi rapidement et une carrière remplie d'opportunités des plus enrichissantes.
+  * `fr-ud-train_06635`  La théorie ondulatoire de la lumière a été principalement développée par Christiaan Huygens dans les années 1670, et par Augustin Fresnel.
+  * `fr-ud-train_06704` Il a tenu des expositions personnelles depuis 1973 et des expositions de groupe depuis 1983.
   * `fr-ud-train_07386` Il devait être un puissant ninja, mais relax et affectueux, et finissant toujours ses phrases par la formule de politesse japonaise.
   * `fr-ud-train_08176` Le premier album s'intitule Alain Cardan, le deuxième Citoyen de l'espace, le troisième Allo... ici Vénus et le quatrième L'exode de la croix ansée.
   * `fr-ud-train_08529` Aujourd'hui, Lucifer et Belzébuth incarnent les deux visages du diable (Lucifer en est le visage violent et haineux, Belzébuth la face perverse et incestueuse).
