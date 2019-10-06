@@ -8,8 +8,10 @@
   * `fr-ud-dev_01008` Quatre points sont accordés pour une victoire et deux pour un nul.
   *  `fr-ud-dev_01437` Ce vallon est bordé au nord par le pic Saint-André (2857 mètres) et le pic de Chabrières (2746 m), à l'est par le pic de Crévoux (2644 m) et la pointe de l'Eyssina (2837 m), et au sud par le Grand Parpaillon (2990 m) et l'arête de la Ratelle (2572 m).
   *  `fr-ud-test_00207` Au menu, en entrée, du pas grand chose, avec beaucoup de salade autour, et une giclée de vinaigre balsamique.
+  * `fr-ud-dev_01528`  Le village de Saint-Léonard n'est desservie que par des voies communales depuis Avilly, Courteuil (RD 924) et Saint-Nicolas-d'Acy (RD 924).
   *  `fr-ud-train_00028` ARF (Application Roll-over Facility) est un logiciel de haute disponibilité, fonctionnant sous AIX sur les machines Bull Escala ou Linux sur les serveurs Bull Novascale.
   *  `fr-ud-train_00114` Tout en exprimant sa « profonde préoccupation face à la nette détérioration de la situation au Sahara occidental », le Parlement européen « condamne fermement, les violents incidents qui se sont produits dans le camp de Gdeim Izik lors de son démantèlement, ainsi que dans la ville d'El Ayoun ».
+  * `fr-ud-train_00264` Il a été désigné par le gouvernement de Kinshasa (mouvance PPRD) au terme des accords de Pretoria, tandis que les trois autres représentent les différentes sensibilités de l'opposition armée (RCD, MLC) ou démocratique.
   * `fr-ud-train_00324`  Cet accident suscita une forte polémique en Espagne (à un moment où la présence espagnole au sein des missions de l'ISAF était contestée) et des accusations envers le ministre de la Défense Federico Trillo d'avoir loué des avions bon marché et peu fiables.
   * `fr-ud-train_00367` Le biélorusse était parlé à la maison par 46,06% de la population et le russe par 52,35%.
   * `fr-ud-train_00397` IVECO fabrique son Daily dans ses usines italiennes de Brescia, à l'Est de Milan mais également dans de nombreux pays étrangers :
@@ -31,7 +33,9 @@
   * `fr-ud-train_04532` Elle a été aussi introduite dans le Nevada aux États-Unis et à Hawaï, ainsi que plusieurs autres espèces de Francolin
   * `fr-ud-train_04608` Au nord, il est bordé par la rivière Kalovita et par le Blok Sava Kovačević, à l'est par le Blok Zaga Malivuk, au sud par le Pančevački put et le Blok Braća Marić et, à l'est, par le Zrenjaninski put, le Blok Branko Momirov et le Partizanski Blok.
   * `fr-ud-train_04966` Durant son service militaire, il obtient une licence de pilote et de navigation de la part des britanniques et suit des cours à l'université militaire aérienne de l'USAF à Montgomery en Alabama aussi bien qu'à l'Air Transport Senior Course à Washington, D.C et des cours de management.
+  * `fr-ud-train_04983` Il est bordé à l'est par la mer des Philippines, à l'ouest par la mer de Chine et au sud par la mer de Célèbes, mais se trouve plus populairement dans l'océan Pacifique.
   * `fr-ud-train_05038` Son neveu Léonce Chagot lui succèdera puis, en 1893, Lionel de Gournay.
+  * `fr-ud-train_05059` La lignée verte désigne l'ensemble des végétaux (plantes et algues) possédant un plaste vert issu d'une endosymbiose primaire (toutes les plantes vertes et la plupart des algues vertes) ou secondaire avec une algue verte (les autres algues vertes : les Chlorarachniophytes et les Euglénophytes).
   * `fr-ud-train_05219` L'agence Dagong est notamment connue pour attribuer une note plus faible à la dette souveraine américaine (« AA », abaissée à « A + » en juillet 2010, puis à « A » le 3 août 2011) que ses 3 concurrentes (AAA, puis AA + pour Standard & Poor's le 5 août 2011).
   * `fr-ud-train_05746`Il reconnaît le Royaume d'Italie sous la maison de Savoie, et Rome comme capitale du Royaume d'Italie.
   * `fr-ud-train_05784` Le limbum'est une langue des Grassfields parlée au Cameroun par près de personnes en 1982 et aussi par une petit nombre au Nigeria.
