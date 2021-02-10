@@ -1,7 +1,7 @@
 
 # Comparison of features used in different French Treebanks
 
-Updated 2021/02/09 (based of UD dev versions or conversion from SUD version)
+Updated 2021/02/10 (based of SUD current versions for Spoken and GSD, for UD dev version for the 5 other corpora)
 
 |                      |     ParTUT |        PUD |     Spoken |        GSD |    Sequoia |        FQB |        FTB |
 |----------------------|:--------------------:|:--------------------:|:--------------------:|:--------------------:|:--------------------:|:--------------------:|:--------------------:|
