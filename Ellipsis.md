@@ -99,7 +99,7 @@
   * `fr-ud-dev_01218` Un renouvellement de l'effectif est à l'ordre du jour ainsi qu'un changement d'entraineur : Jürgen Klopp succédant à Thomas Doll.
   * `fr-ud-dev_01289` C'est la mise en ordre des lois et juridictions du royaume, dont le Sud était de droit « romain » et le nord de droit coutumier.
   * `fr-ud-dev_01926` Le droit d'entrée est de 15 $ pour les adultes, 12 $ pour les 65 ans et plus, 9 $ pour les jeunes de 13 à 25 ans et c'est gratuit pour les moins de 12 ans.
-  *`fr-ud-train_00732` Selon le maire, la technologie est obsolète, les pièces de rechange indisponibles et les compétences techniques éparpillées.
+  * `fr-ud-train_00732` Selon le maire, la technologie est obsolète, les pièces de rechange indisponibles et les compétences techniques éparpillées.
   * `fr-ud-train_03223` Les moules étaient vraiment bonnes, mais le service Zéro
   * `fr-ud-train_03347` Maire de Longny-au-Perche et conseiller général, il est député de l'Orne de 1914 à 1931 et sénateur de ce même département de 1931 à 1940.
   * `fr-ud-train_05093` Son dos est gris violacé, son ventre de couleur crème.
