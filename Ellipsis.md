@@ -15,8 +15,7 @@ Les exemples en italiques sont discutables.
   * `fr-ud-dev_01238` De même, certains plats, comme la carpe farcie, ont été élaborés afin de ne pas transgresser l'interdit de séparer le grain de l'ivraie, c'est-à-dire la chair du poisson de ses arêtes.
   *  `fr-ud-dev_01437` Ce vallon est bordé au nord par le pic Saint-André (2857 mètres) et le pic de Chabrières (2746 m), à l'est par le pic de Crévoux (2644 m) et la pointe de l'Eyssina (2837 m), et au sud par le Grand Parpaillon (2990 m) et l'arête de la Ratelle (2572 m).
   *  `fr-ud-test_00115` ... c'est M. Moussavi qui a vu lundi matin son domicile encerclé et ses téléphones coupés, selon son site internet.
-  *  `fr-ud-test_00192` 200 vols ont été annulés samedi, et ce malgré la déclaration du porte-parole de la compagnie au premier jour de la gréve.
-  *  `fr-ud-test_00276` ... j'ai été ainsi que mon ami ravi de trouver dans une seule et même boutique des montures tendance dans les plus grandes marque ou de petits créateurs moins connu mais très fashion et aussi pour mon ami quelque chose d'un peu plus classique.
+   *  `fr-ud-test_00276` ... j'ai été ainsi que mon ami ravi de trouver dans une seule et même boutique des montures tendance dans les plus grandes marque ou de petits créateurs moins connu mais très fashion et aussi pour mon ami quelque chose d'un peu plus classique.
   *  `fr-ud-dev_01506` ... la sortie de leur pays de la zone Euro en sera inéluctable et, par effet induit, l'éclatement de celle-ci.
   * `fr-ud-dev_01529` Il a aussi écrit en vers le Tiếng địch sông Ô (Le son d'une flute sur la Rivière Ô), une tragédie qui s'est jouée en deux fois : la première fois en deux soirées 4 et 5 mai 1946 au Théâtre municipal de Hà Nội et les deux autres soirées, 23 et 24 mai 1940 au Théâtre provincial de Hà Tĩnh.
   * `fr-ud-dev_01551` Le français est utilisé au travail par 50,8% des travailleurs et l'anglais par 41,7% alors que 2,3% des travailleurs utilisent les deux langues officielles.
@@ -74,8 +73,7 @@ Les exemples en italiques sont discutables.
   * `fr-ud-train_06635`  _La théorie ondulatoire de la lumière a été principalement développée par Christiaan Huygens dans les années 1670, et par Augustin Fresnel._
   * `fr-ud-train_06704` Il a tenu des expositions personnelles depuis 1973 et des expositions de groupe depuis 1983.
   * `fr-ud-train_06732` Ils sont contaminés par voie sanguine par un virus bénin qui restructure certains tissus de leur cerveau et les rend capables de se connecter à l'ordinateur central ou, si l'ordinateur ne possède pas la réponse (par ex, si on demande au devin des nouvelles de sa famille), à un autre devin ou une autre sibylle.
-  * `fr-ud-train_06899` _Elle a localement conduit à la création de peuplements à dominantes monoclonales et ce sans aucune intervention de l'homme._
-  * `fr-ud-train_06963` En 2003, il prend les rênes de la Primavera avec qui il remporte le championnat en 2005-2006, deux Coppa Italia Primavera (2003-2004 et 2006-2007), deux Supercoppa Primavera (2006 et 2007) et deux Tornei di Viareggio (2004 et 2005).
+   * `fr-ud-train_06963` En 2003, il prend les rênes de la Primavera avec qui il remporte le championnat en 2005-2006, deux Coppa Italia Primavera (2003-2004 et 2006-2007), deux Supercoppa Primavera (2006 et 2007) et deux Tornei di Viareggio (2004 et 2005).
   * `fr-ud-train_07032` ... les six hommes avaient reconnu à des degrés divers leur participation aux faits, certains ayant pris part à l'abordage, d'autres à la garde des otages ...
   * `fr-ud-train_07182`  L'abbé Pierre a rencontré au cours de sa vie les papes Pie, Pie, Jean et à plusieurs reprises Jean-Paul ;
   * `fr-ud-train_07333` Il a une vingtaine de sélections en France toutes catégories et une vingtaine en sélection portugaise ;
@@ -180,5 +178,17 @@ Les exemples en italiques sont discutables.
   * `fr-ud-train_05059` La lignée verte désigne l'ensemble des végétaux (plantes et algues) possédant un plaste vert issu d'une endosymbiose primaire (toutes les plantes vertes et la plupart des algues vertes) ou secondaire avec une algue verte (les autres algues vertes : les Chlorarachniophytes et les Euglénophytes).
   * `fr-ud-train_08084` _La marque est fondée par sa créatrice éponyme et son mari en 1993, avec l'ouverture d'un premier point de vente à Paris dans le quartier de Saint-Germain-des-Prés l'année suivante, puis d'un réseau national, et enfin international par la suite ;_
  * `fr-ud-train_10090` Il fascine les marchands qui se rendent sur les foires bourguignonnes, sa couleur de robe est réputée moins salissante que celle du percheron (gris clair) et du nivernais (noir).
-  *`fr-ud-train_14393` Ils montrent des scènes sexuellement explicites dans une limousine ou autour d'un jacuzzi et d'un taureau mécanique, ou encore de striptease dans une cage et autour d'une barre de pole dance.
+ *`fr-ud-train_14393` Ils montrent des scènes sexuellement explicites dans une limousine ou autour d'un jacuzzi et d'un taureau mécanique, ou encore de striptease dans une cage et autour d'une barre de pole dance.
  
+  # Exemples de phrases de UD-French-GSD avec l'expression "et ce" 
+ * `fr-ud-test_00192` 200 vols ont été annulés samedi, et ce malgré la déclaration du porte-parole de la compagnie au premier jour de la gréve.
+ * `fr-ud-train_01412` Le 12 novembre 2010, Claude Guéant dépose plainte et ce pour la « première fois de [sa] vie », devant la dix-septième chambre du tribunal de grande instance de Paris ...
+ * `fr-ud-train_03065` Et ce d'autant plus que nul ne sait où et quand passera le prochain camion.
+ * `fr-ud-train_06201` Il a également lancé un appel au gouvernement du Maroc pour "qu'il renonce à l'usage de la force et privilège la voie du dialogue qui permettra de parvenir à une solution durable au différend, à travers l'exercice libre par le peuple du Sahara occidental de son droit à l'autodétermination, et ce sur la base des décisions pertinentes des Nations unies et de l'union africaine, y compris le plan d'action de tripoli du 31 aout 2009".
+ * `fr-ud-train_06899` Elle a localement conduit à la création de peuplements à dominantes monoclonales et ce sans aucune intervention de l'homme.
+ * `fr-ud-train_08943` C'est un maître français, Maître Martin, qui semble avoir été le premier maître d'œuvre à partir de 1227, et ce, jusqu'en 1234.
+ * `fr-ud-train_10208` Elle fut apparemment prononcée en une seule occasion, et ce par des soldats renégats que Claude avait condamnés à mourir au cours d'une naumachie au bord du lac Fucin.
+ * `fr-ud-train_11704` ... ces trois femmes sont les seules représentantes des citoyennes mauritaniennes, et ce, malgré l'appel du président à Néma.
+ * `fr-ud-train_11950` Plus de 80% des exportations du Québec vont vers les États-Unis, et ce, pour une somme totalisant presque 60 milliards de dollars.
+ * `fr-ud-train_12176` Ils se sentent abandonnés par la communauté internationale, par l'ONU, par l'UE et par les gouvernements des pays européens et ce, à juste titre.
+ * `fr-ud-train_13445` Mais la délimitation des départements français en 1790 l'a situé dans la Meurthe, donc en Lorraine, et ce malgré les protestations des habitants de Phalsbourg, de Lixheim et de Garrebourg, et malgré l'accord du district de Haguenau de les intégrer au Bas-Rhin.
